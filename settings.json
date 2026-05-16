@@ -1,0 +1,12 @@
+{
+  "warning": "Do not modify settings here! only do it from the app!",
+  "game_mode": "Deadlock",
+  "language": "English | en-us",
+  "cs2_server_revision": "1778707800",
+  "deadlock_server_revision": "1778707800",
+  "marathon_server_revision": "-1",
+  "is_clustered": false,
+  "version_check_on_startup": true,
+  "server_presets": [],
+  "last_selected_preset_names": {}
+}
